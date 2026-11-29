@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:00:12.585148+00:00",
+  "generatedAt": "2026-11-29T16:01:59.425980+00:00",
   "claude": {
     "daily": [
       {
@@ -206,16 +206,20 @@
       {
         "date": "2026-11-26",
         "tokens": 25259259
+      },
+      {
+        "date": "2026-11-28",
+        "tokens": 3930860
       }
     ],
     "byModel": [
       {
         "model": "gpt-6.1-sol",
-        "tokens": 655025511
+        "tokens": 658575127
       },
       {
         "model": "codex-auto-review",
-        "tokens": 44454074
+        "tokens": 44835318
       },
       {
         "model": "gpt-6.2-sol",
@@ -229,7 +233,7 @@
     "byProject": [
       {
         "project": "Counterpoint 2",
-        "tokens": 647422799
+        "tokens": 651353659
       },
       {
         "project": "g-p-6ad1ad26e93c81919c3667ff260d16e1",
@@ -346,14 +350,21 @@
         "planType": "prolite",
         "windowMinutes": 10080,
         "resetsAt": 1795751966
+      },
+      {
+        "date": "2026-11-28",
+        "usedPercent": 0.0,
+        "planType": "prolite",
+        "windowMinutes": 10080,
+        "resetsAt": 1796445857
       }
     ],
     "currentWindow": {
-      "observedAt": "2026-11-26T01:46:51.076Z",
-      "usedPercent": 10.0,
+      "observedAt": "2026-11-28T21:54:15.803Z",
+      "usedPercent": 0.0,
       "planType": "prolite",
       "windowMinutes": 10080,
-      "resetsAt": 1795751966
+      "resetsAt": 1796445857
     },
     "topSessions": [
       {
@@ -371,12 +382,12 @@
         "file": "rollout-2026-11-12T09-16-40-01a1d0c2-f640-7e10-a558-0906f0b30b90.jsonl",
         "sessionId": "01a1d0c2-f640-7e10-a558-0906f0b30b90",
         "startDate": "2026-11-12",
-        "endDate": "2026-11-14",
+        "endDate": "2026-11-28",
         "project": "Counterpoint 2",
         "model": "gpt-6.1-sol",
-        "tokens": 85317929,
+        "tokens": 88867545,
         "agentNickname": null,
-        "rateLimitPercentDelta": -35.0
+        "rateLimitPercentDelta": -40.0
       },
       {
         "file": "rollout-2026-11-25T14-12-13-01a214c4-373e-79f0-bb09-39d8ccf74f04.jsonl",

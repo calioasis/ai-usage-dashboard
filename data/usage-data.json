@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:00:05.687375+00:00",
+  "generatedAt": "2026-12-04T16:00:05.214167+00:00",
   "claude": {
     "daily": [
       {
@@ -198,7 +198,11 @@
       },
       {
         "date": "2026-12-03",
-        "tokens": 299999405
+        "tokens": 320321141
+      },
+      {
+        "date": "2026-12-04",
+        "tokens": 6509059
       }
     ],
     "byModel": [
@@ -208,11 +212,11 @@
       },
       {
         "model": "gpt-6.2-sol",
-        "tokens": 287354263
+        "tokens": 313720553
       },
       {
         "model": "codex-auto-review",
-        "tokens": 30129933
+        "tokens": 30594438
       },
       {
         "model": "gpt-6.2-astra",
@@ -222,7 +226,7 @@
     "byProject": [
       {
         "project": "Counterpoint 2",
-        "tokens": 698095184
+        "tokens": 724925979
       }
     ],
     "rateLimitHistory": [
@@ -302,11 +306,18 @@
         "planType": "prolite",
         "windowMinutes": 10080,
         "resetsAt": 1796855441
+      },
+      {
+        "date": "2026-12-04",
+        "usedPercent": 4.0,
+        "planType": "prolite",
+        "windowMinutes": 10080,
+        "resetsAt": 1796915257
       }
     ],
     "currentWindow": {
-      "observedAt": "2026-12-03T15:43:15.146Z",
-      "usedPercent": 2.0,
+      "observedAt": "2026-12-04T15:59:10.117Z",
+      "usedPercent": 4.0,
       "planType": "prolite",
       "windowMinutes": 10080,
       "resetsAt": 1796915257
@@ -319,9 +330,9 @@
         "endDate": "2026-12-03",
         "project": "Counterpoint 2",
         "model": "gpt-6.2-sol",
-        "tokens": 443349440,
+        "tokens": 463206671,
         "agentNickname": null,
-        "rateLimitPercentDelta": 2.0
+        "rateLimitPercentDelta": 3.0
       },
       {
         "file": "rollout-2026-11-12T09-16-40-01a1d0c2-f640-7e10-a558-0906f0b30b90.jsonl",
@@ -366,6 +377,17 @@
         "tokens": 12490209,
         "agentNickname": null,
         "rateLimitPercentDelta": 2.0
+      },
+      {
+        "file": "rollout-2026-12-04T06-43-24-01a24182-8bb7-7df1-abc6-fc10ee1d94b3.jsonl",
+        "sessionId": "01a24182-8bb7-7df1-abc6-fc10ee1d94b3",
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-04",
+        "project": "Counterpoint 2",
+        "model": "gpt-6.2-sol",
+        "tokens": 6509059,
+        "agentNickname": null,
+        "rateLimitPercentDelta": 1.0
       },
       {
         "file": "rollout-2026-12-02T21-25-53-01a23a5d-c3b2-7e51-9881-88c66e903bce.jsonl",
@@ -555,6 +577,17 @@
         "rateLimitPercentDelta": 1.0
       },
       {
+        "file": "rollout-2026-12-03T08-26-28-01a23cba-8cc9-7623-b939-7a0b7aa261b3.jsonl",
+        "sessionId": "01a23cba-8cc9-7623-b939-7a0b7aa261b3",
+        "startDate": "2026-12-03",
+        "endDate": "2026-12-03",
+        "project": "Counterpoint 2",
+        "model": "codex-auto-review",
+        "tokens": 464505,
+        "agentNickname": null,
+        "rateLimitPercentDelta": 1.0
+      },
+      {
         "file": "rollout-2026-11-28T13-28-22-01a2240f-271c-7e12-97bf-ceec28e3bdca.jsonl",
         "sessionId": "01a2240f-271c-7e12-97bf-ceec28e3bdca",
         "startDate": "2026-11-28",
@@ -564,28 +597,6 @@
         "tokens": 381244,
         "agentNickname": null,
         "rateLimitPercentDelta": 0.0
-      },
-      {
-        "file": "rollout-2026-11-25T17-43-54-01a21586-0473-70b1-b177-f4a340fcf4cf.jsonl",
-        "sessionId": "01a21586-0473-70b1-b177-f4a340fcf4cf",
-        "startDate": "2026-11-26",
-        "endDate": "2026-11-26",
-        "project": "Counterpoint 2",
-        "model": "codex-auto-review",
-        "tokens": 173612,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 0.0
-      },
-      {
-        "file": "rollout-2026-12-02T21-28-49-01a23a60-72da-72d2-b8ac-f010fa4e20cf.jsonl",
-        "sessionId": "01a23a60-72da-72d2-b8ac-f010fa4e20cf",
-        "startDate": "2026-12-03",
-        "endDate": "2026-12-03",
-        "project": "Counterpoint 2",
-        "model": "codex-auto-review",
-        "tokens": 164038,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 1.0
       }
     ],
     "threadFanouts": [

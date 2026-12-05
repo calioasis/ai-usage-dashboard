@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:00:05.214167+00:00",
+  "generatedAt": "2026-12-05T16:00:05.765318+00:00",
   "claude": {
     "daily": [
       {
@@ -202,7 +202,7 @@
       },
       {
         "date": "2026-12-04",
-        "tokens": 6509059
+        "tokens": 11918619
       }
     ],
     "byModel": [
@@ -212,7 +212,7 @@
       },
       {
         "model": "gpt-6.2-sol",
-        "tokens": 313720553
+        "tokens": 319130113
       },
       {
         "model": "codex-auto-review",
@@ -226,7 +226,7 @@
     "byProject": [
       {
         "project": "Counterpoint 2",
-        "tokens": 724925979
+        "tokens": 730335539
       }
     ],
     "rateLimitHistory": [
@@ -316,7 +316,7 @@
       }
     ],
     "currentWindow": {
-      "observedAt": "2026-12-04T15:59:10.117Z",
+      "observedAt": "2026-12-04T23:56:34.228Z",
       "usedPercent": 4.0,
       "planType": "prolite",
       "windowMinutes": 10080,
@@ -385,7 +385,7 @@
         "endDate": "2026-12-04",
         "project": "Counterpoint 2",
         "model": "gpt-6.2-sol",
-        "tokens": 6509059,
+        "tokens": 11918619,
         "agentNickname": null,
         "rateLimitPercentDelta": 1.0
       },

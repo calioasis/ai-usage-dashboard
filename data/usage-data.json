@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:00:28.275036+00:00",
+  "generatedAt": "2026-12-17T16:00:05.705521+00:00",
   "claude": {
     "daily": [
       {
@@ -211,12 +211,16 @@
       {
         "date": "2026-12-16",
         "tokens": 26968494
+      },
+      {
+        "date": "2026-12-17",
+        "tokens": 3998088
       }
     ],
     "byModel": [
       {
         "model": "gpt-6.2-sol",
-        "tokens": 556614129
+        "tokens": 560612217
       },
       {
         "model": "gpt-6.1-sol",
@@ -246,7 +250,7 @@
       },
       {
         "project": "find-the-thread-where-we-are",
-        "tokens": 86319123
+        "tokens": 90317211
       },
       {
         "project": "repos",
@@ -355,11 +359,18 @@
         "planType": "prolite",
         "windowMinutes": 10080,
         "resetsAt": 1797898386
+      },
+      {
+        "date": "2026-12-17",
+        "usedPercent": 10.0,
+        "planType": "prolite",
+        "windowMinutes": 10080,
+        "resetsAt": 1797898386
       }
     ],
     "currentWindow": {
-      "observedAt": "2026-12-16T02:38:03.018Z",
-      "usedPercent": 9.0,
+      "observedAt": "2026-12-17T02:35:58.449Z",
+      "usedPercent": 10.0,
       "planType": "prolite",
       "windowMinutes": 10080,
       "resetsAt": 1797898386
@@ -380,12 +391,12 @@
         "file": "rollout-2026-12-14T18-43-10-01a27795-1ae2-7853-9e12-5171cd753ebe.jsonl",
         "sessionId": "01a27795-1ae2-7853-9e12-5171cd753ebe",
         "startDate": "2026-12-15",
-        "endDate": "2026-12-16",
+        "endDate": "2026-12-17",
         "project": "find-the-thread-where-we-are",
         "model": "gpt-6.2-sol",
-        "tokens": 77895509,
+        "tokens": 81893597,
         "agentNickname": null,
-        "rateLimitPercentDelta": 9.0
+        "rateLimitPercentDelta": 10.0
       },
       {
         "file": "rollout-2026-12-14T12-25-03-01a2763a-ef21-7761-987f-38fe7e3f1c40.jsonl",

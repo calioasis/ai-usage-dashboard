@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:00:05.810984+00:00",
+  "generatedAt": "2026-12-20T16:00:01.474358+00:00",
   "claude": {
     "daily": [
       {
@@ -218,11 +218,11 @@
       },
       {
         "date": "2026-12-08",
-        "tokens": 171680203
+        "tokens": 171357999
       },
       {
         "date": "2026-12-12",
-        "tokens": 12436579
+        "tokens": 9594764
       },
       {
         "date": "2026-12-14",
@@ -252,7 +252,7 @@
     "byModel": [
       {
         "model": "gpt-6.2-sol",
-        "tokens": 731248380
+        "tokens": 729930673
       },
       {
         "model": "gpt-6.1-sol",
@@ -268,7 +268,7 @@
       },
       {
         "model": "codex-auto-review",
-        "tokens": 67395929
+        "tokens": 65549617
       },
       {
         "model": "gpt-5.6-terra",
@@ -286,7 +286,7 @@
     "byProject": [
       {
         "project": "Counterpoint 2",
-        "tokens": 927579863
+        "tokens": 924415844
       },
       {
         "project": "find-the-thread-where-we-are",

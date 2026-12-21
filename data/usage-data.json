@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:00:01.474358+00:00",
+  "generatedAt": "2026-12-21T16:00:05.790879+00:00",
   "claude": {
     "daily": [
       {
@@ -222,11 +222,11 @@
       },
       {
         "date": "2026-12-12",
-        "tokens": 9594764
+        "tokens": 1276366
       },
       {
         "date": "2026-12-14",
-        "tokens": 71328728
+        "tokens": 64618565
       },
       {
         "date": "2026-12-15",
@@ -247,12 +247,20 @@
       {
         "date": "2026-12-19",
         "tokens": 200338446
+      },
+      {
+        "date": "2026-12-20",
+        "tokens": 22121940
+      },
+      {
+        "date": "2026-12-21",
+        "tokens": 8452038
       }
     ],
     "byModel": [
       {
         "model": "gpt-6.2-sol",
-        "tokens": 729930673
+        "tokens": 719728437
       },
       {
         "model": "gpt-6.1-sol",
@@ -260,23 +268,23 @@
       },
       {
         "model": "gpt-6.2-astra",
-        "tokens": 133247690
+        "tokens": 133578905
+      },
+      {
+        "model": "codex-auto-review",
+        "tokens": 72078284
       },
       {
         "model": "gpt-5.5",
         "tokens": 69339665
       },
       {
-        "model": "codex-auto-review",
-        "tokens": 65549617
+        "model": "gpt-6.3-astra",
+        "tokens": 27455772
       },
       {
         "model": "gpt-5.6-terra",
         "tokens": 22963102
-      },
-      {
-        "model": "gpt-6.3-astra",
-        "tokens": 8568001
       },
       {
         "model": "gpt-6.1-terra",
@@ -286,7 +294,7 @@
     "byProject": [
       {
         "project": "Counterpoint 2",
-        "tokens": 924415844
+        "tokens": 939722234
       },
       {
         "project": "find-the-thread-where-we-are",
@@ -301,12 +309,12 @@
         "tokens": 41570032
       },
       {
-        "project": "https-www-youtube-com-watch-v",
-        "tokens": 638426
+        "project": "thi",
+        "tokens": 690950
       },
       {
-        "project": "thi",
-        "tokens": 451923
+        "project": "https-www-youtube-com-watch-v",
+        "tokens": 638426
       },
       {
         "project": "what-version-of-node-are-we-2",
@@ -432,7 +440,7 @@
       },
       {
         "date": "2026-12-12",
-        "usedPercent": 1.0,
+        "usedPercent": 0.0,
         "planType": "prolite",
         "windowMinutes": 10080,
         "resetsAt": 1797663839
@@ -478,26 +486,40 @@
         "planType": "prolite",
         "windowMinutes": 10080,
         "resetsAt": 1797898386
+      },
+      {
+        "date": "2026-12-20",
+        "usedPercent": 6.0,
+        "planType": "prolite",
+        "windowMinutes": 10080,
+        "resetsAt": 1798323196
+      },
+      {
+        "date": "2026-12-21",
+        "usedPercent": 8.0,
+        "planType": "prolite",
+        "windowMinutes": 10080,
+        "resetsAt": 1798323196
       }
     ],
     "currentWindow": {
-      "observedAt": "2026-12-19T03:40:07.683Z",
-      "usedPercent": 46.0,
+      "observedAt": "2026-12-21T04:57:28.510Z",
+      "usedPercent": 8.0,
       "planType": "prolite",
       "windowMinutes": 10080,
-      "resetsAt": 1797898386
+      "resetsAt": 1798323196
     },
     "topSessions": [
       {
         "file": "rollout-2026-11-05T19-37-35-01a1aeee-e84d-7690-9746-f8ace4d02fb5.jsonl",
         "sessionId": "01a1aeee-e84d-7690-9746-f8ace4d02fb5",
         "startDate": "2026-11-06",
-        "endDate": "2026-12-15",
+        "endDate": "2026-12-21",
         "project": "Counterpoint 2",
         "model": "gpt-6.3-astra",
-        "tokens": 672454598,
+        "tokens": 691342369,
         "agentNickname": null,
-        "rateLimitPercentDelta": 5.0
+        "rateLimitPercentDelta": 8.0
       },
       {
         "file": "rollout-2026-12-14T18-43-10-01a27795-1ae2-7853-9e12-5171cd753ebe.jsonl",
@@ -588,15 +610,15 @@
         "rateLimitPercentDelta": -2.0
       },
       {
-        "file": "rollout-2026-12-11T23-03-57-01a26910-c846-7670-8cd4-36ffc20a223d.jsonl",
-        "sessionId": "01a26910-c846-7670-8cd4-36ffc20a223d",
-        "startDate": "2026-12-12",
-        "endDate": "2026-12-14",
+        "file": "rollout-2026-12-20T15-13-17-01a295bb-1c40-7aa0-88ba-e1e69463bba3.jsonl",
+        "sessionId": "01a295bb-1c40-7aa0-88ba-e1e69463bba3",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-21",
         "project": "Counterpoint 2",
-        "model": "gpt-6.2-sol",
-        "tokens": 9566125,
+        "model": "codex-auto-review",
+        "tokens": 9240803,
         "agentNickname": null,
-        "rateLimitPercentDelta": 1.0
+        "rateLimitPercentDelta": 3.0
       },
       {
         "file": "rollout-2026-12-08T05-46-30-01a255e7-e2d3-7783-9245-8655acbe6b2e.jsonl",
@@ -652,17 +674,6 @@
         "tokens": 5194765,
         "agentNickname": null,
         "rateLimitPercentDelta": 4.0
-      },
-      {
-        "file": "rollout-2026-12-13T18-54-25-01a27279-0e38-70f2-987b-b3f25f40e19e.jsonl",
-        "sessionId": "01a27279-0e38-70f2-987b-b3f25f40e19e",
-        "startDate": "2026-12-14",
-        "endDate": "2026-12-14",
-        "project": "Counterpoint 2",
-        "model": "codex-auto-review",
-        "tokens": 4412985,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 5.0
       },
       {
         "file": "rollout-2026-12-18T15-56-16-01a28b95-bf0b-7923-947f-6d4ca748286b.jsonl",
@@ -740,6 +751,17 @@
         "tokens": 2562803,
         "agentNickname": null,
         "rateLimitPercentDelta": 2.0
+      },
+      {
+        "file": "rollout-2026-12-20T14-55-37-01a295aa-eff6-7f51-b540-982c0cb3ab67.jsonl",
+        "sessionId": "01a295aa-eff6-7f51-b540-982c0cb3ab67",
+        "startDate": "2026-12-20",
+        "endDate": "2026-12-20",
+        "project": "Counterpoint 2",
+        "model": "codex-auto-review",
+        "tokens": 1967558,
+        "agentNickname": null,
+        "rateLimitPercentDelta": 0.0
       },
       {
         "file": "rollout-2026-12-14T19-17-05-01a277b4-28f6-7e51-bcd4-35eb99fba984.jsonl",

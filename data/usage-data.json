@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:00:05.790879+00:00",
+  "generatedAt": "2026-12-22T16:01:38.958111+00:00",
   "claude": {
     "daily": [
       {
@@ -254,7 +254,11 @@
       },
       {
         "date": "2026-12-21",
-        "tokens": 8452038
+        "tokens": 9100180
+      },
+      {
+        "date": "2026-12-22",
+        "tokens": 1038796
       }
     ],
     "byModel": [
@@ -272,7 +276,7 @@
       },
       {
         "model": "codex-auto-review",
-        "tokens": 72078284
+        "tokens": 72221752
       },
       {
         "model": "gpt-5.5",
@@ -280,7 +284,7 @@
       },
       {
         "model": "gpt-6.3-astra",
-        "tokens": 27455772
+        "tokens": 28999242
       },
       {
         "model": "gpt-5.6-terra",
@@ -294,7 +298,7 @@
     "byProject": [
       {
         "project": "Counterpoint 2",
-        "tokens": 939722234
+        "tokens": 941409172
       },
       {
         "project": "find-the-thread-where-we-are",
@@ -496,15 +500,22 @@
       },
       {
         "date": "2026-12-21",
-        "usedPercent": 8.0,
+        "usedPercent": 10.0,
+        "planType": "prolite",
+        "windowMinutes": 10080,
+        "resetsAt": 1798323196
+      },
+      {
+        "date": "2026-12-22",
+        "usedPercent": 11.0,
         "planType": "prolite",
         "windowMinutes": 10080,
         "resetsAt": 1798323196
       }
     ],
     "currentWindow": {
-      "observedAt": "2026-12-21T04:57:28.510Z",
-      "usedPercent": 8.0,
+      "observedAt": "2026-12-22T01:01:52.824Z",
+      "usedPercent": 11.0,
       "planType": "prolite",
       "windowMinutes": 10080,
       "resetsAt": 1798323196
@@ -514,12 +525,12 @@
         "file": "rollout-2026-11-05T19-37-35-01a1aeee-e84d-7690-9746-f8ace4d02fb5.jsonl",
         "sessionId": "01a1aeee-e84d-7690-9746-f8ace4d02fb5",
         "startDate": "2026-11-06",
-        "endDate": "2026-12-21",
+        "endDate": "2026-12-22",
         "project": "Counterpoint 2",
         "model": "gpt-6.3-astra",
-        "tokens": 691342369,
+        "tokens": 692885839,
         "agentNickname": null,
-        "rateLimitPercentDelta": 8.0
+        "rateLimitPercentDelta": 11.0
       },
       {
         "file": "rollout-2026-12-14T18-43-10-01a27795-1ae2-7853-9e12-5171cd753ebe.jsonl",

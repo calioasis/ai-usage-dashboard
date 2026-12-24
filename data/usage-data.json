@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:00:05.768371+00:00",
+  "generatedAt": "2026-12-24T16:00:05.704432+00:00",
   "claude": {
     "daily": [
       {
@@ -206,11 +206,11 @@
       },
       {
         "date": "2026-12-15",
-        "tokens": 66742717
+        "tokens": 62260348
       },
       {
         "date": "2026-12-16",
-        "tokens": 26968494
+        "tokens": 25010626
       },
       {
         "date": "2026-12-17",
@@ -256,7 +256,7 @@
       },
       {
         "model": "codex-auto-review",
-        "tokens": 67733514
+        "tokens": 61293277
       },
       {
         "model": "gpt-6.3-astra",
@@ -282,7 +282,7 @@
       },
       {
         "project": "find-the-thread-where-we-are",
-        "tokens": 236362219
+        "tokens": 229921982
       },
       {
         "project": "New project",
@@ -547,17 +547,6 @@
         "rateLimitPercentDelta": 5.0
       },
       {
-        "file": "rollout-2026-12-15T09-21-41-01a27ab9-6bfc-7c60-9191-7a37b2c03ff6.jsonl",
-        "sessionId": "01a27ab9-6bfc-7c60-9191-7a37b2c03ff6",
-        "startDate": "2026-12-15",
-        "endDate": "2026-12-16",
-        "project": "find-the-thread-where-we-are",
-        "model": "codex-auto-review",
-        "tokens": 6339661,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 3.0
-      },
-      {
         "file": "rollout-2026-12-18T15-55-34-01a28b95-1a78-76d1-96e3-0aea8cb2dc50.jsonl",
         "sessionId": "01a28b95-1a78-76d1-96e3-0aea8cb2dc50",
         "startDate": "2026-12-18",
@@ -730,6 +719,17 @@
         "project": "New project",
         "model": "codex-auto-review",
         "tokens": 1239275,
+        "agentNickname": null,
+        "rateLimitPercentDelta": 0.0
+      },
+      {
+        "file": "rollout-2026-12-18T17-59-51-01a28c06-e20f-7b63-9fc8-6228a34e8fd2.jsonl",
+        "sessionId": "01a28c06-e20f-7b63-9fc8-6228a34e8fd2",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "project": "New project",
+        "model": "codex-auto-review",
+        "tokens": 1152700,
         "agentNickname": null,
         "rateLimitPercentDelta": 0.0
       }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:00:05.705029+00:00",
+  "generatedAt": "2026-12-29T16:00:06.035697+00:00",
   "claude": {
     "daily": [
       {
@@ -157,30 +157,6 @@
   "codex": {
     "daily": [
       {
-        "date": "2026-05-14",
-        "tokens": 30061100
-      },
-      {
-        "date": "2026-07-31",
-        "tokens": 367608
-      },
-      {
-        "date": "2026-08-20",
-        "tokens": 5472276
-      },
-      {
-        "date": "2026-08-24",
-        "tokens": 938548
-      },
-      {
-        "date": "2026-08-27",
-        "tokens": 16147245
-      },
-      {
-        "date": "2026-09-18",
-        "tokens": 405033
-      },
-      {
         "date": "2026-11-06",
         "tokens": 227890287
       },
@@ -206,31 +182,15 @@
       },
       {
         "date": "2026-12-15",
-        "tokens": 62260348
-      },
-      {
-        "date": "2026-12-16",
-        "tokens": 25010626
-      },
-      {
-        "date": "2026-12-17",
-        "tokens": 4609527
-      },
-      {
-        "date": "2026-12-18",
-        "tokens": 127538031
-      },
-      {
-        "date": "2026-12-19",
-        "tokens": 200338446
+        "tokens": 9375465
       },
       {
         "date": "2026-12-20",
-        "tokens": 22121940
+        "tokens": 14366817
       },
       {
         "date": "2026-12-21",
-        "tokens": 9100180
+        "tokens": 5169096
       },
       {
         "date": "2026-12-22",
@@ -242,112 +202,38 @@
       },
       {
         "date": "2026-12-28",
-        "tokens": 6650683
+        "tokens": 7328637
       }
     ],
     "byModel": [
       {
         "model": "gpt-6.2-sol",
-        "tokens": 647350343
+        "tokens": 394820583
       },
       {
         "model": "gpt-6.1-sol",
         "tokens": 245794179
       },
       {
+        "model": "gpt-6.3-astra",
+        "tokens": 38978541
+      },
+      {
         "model": "gpt-6.2-astra",
-        "tokens": 138438058
+        "tokens": 29409927
       },
       {
         "model": "codex-auto-review",
-        "tokens": 63084807
-      },
-      {
-        "model": "gpt-6.3-astra",
-        "tokens": 39606179
-      },
-      {
-        "model": "gpt-5.5",
-        "tokens": 30428708
-      },
-      {
-        "model": "gpt-5.6-terra",
-        "tokens": 22963102
-      },
-      {
-        "model": "gpt-6.1-terra",
-        "tokens": 1537611
+        "tokens": 5418181
       }
     ],
     "byProject": [
       {
         "project": "Counterpoint 2",
-        "tokens": 883977862
-      },
-      {
-        "project": "find-the-thread-where-we-are",
-        "tokens": 229921982
-      },
-      {
-        "project": "New project",
-        "tokens": 73597707
-      },
-      {
-        "project": "thi",
-        "tokens": 690950
-      },
-      {
-        "project": "https-www-youtube-com-watch-v",
-        "tokens": 638426
-      },
-      {
-        "project": "what-version-of-node-are-we-2",
-        "tokens": 376060
+        "tokens": 714421411
       }
     ],
     "rateLimitHistory": [
-      {
-        "date": "2026-05-14",
-        "usedPercent": 98.0,
-        "planType": "plus",
-        "windowMinutes": 300,
-        "resetsAt": 1778795361
-      },
-      {
-        "date": "2026-07-31",
-        "usedPercent": 3.0,
-        "planType": "prolite",
-        "windowMinutes": 10080,
-        "resetsAt": 1785986739
-      },
-      {
-        "date": "2026-08-20",
-        "usedPercent": 3.0,
-        "planType": "prolite",
-        "windowMinutes": 10080,
-        "resetsAt": 1787855094
-      },
-      {
-        "date": "2026-08-24",
-        "usedPercent": 0.0,
-        "planType": "prolite",
-        "windowMinutes": 10080,
-        "resetsAt": 1788188302
-      },
-      {
-        "date": "2026-08-27",
-        "usedPercent": 4.0,
-        "planType": "prolite",
-        "windowMinutes": 10080,
-        "resetsAt": 1788453635
-      },
-      {
-        "date": "2026-09-18",
-        "usedPercent": 49.0,
-        "planType": "prolite",
-        "windowMinutes": 10080,
-        "resetsAt": 1790357163
-      },
       {
         "date": "2026-11-06",
         "usedPercent": 30.0,
@@ -392,35 +278,7 @@
       },
       {
         "date": "2026-12-15",
-        "usedPercent": 8.0,
-        "planType": "prolite",
-        "windowMinutes": 10080,
-        "resetsAt": 1797898386
-      },
-      {
-        "date": "2026-12-16",
-        "usedPercent": 9.0,
-        "planType": "prolite",
-        "windowMinutes": 10080,
-        "resetsAt": 1797898386
-      },
-      {
-        "date": "2026-12-17",
-        "usedPercent": 13.0,
-        "planType": "prolite",
-        "windowMinutes": 10080,
-        "resetsAt": 1797898386
-      },
-      {
-        "date": "2026-12-18",
-        "usedPercent": 32.0,
-        "planType": "prolite",
-        "windowMinutes": 10080,
-        "resetsAt": 1797898386
-      },
-      {
-        "date": "2026-12-19",
-        "usedPercent": 46.0,
+        "usedPercent": 5.0,
         "planType": "prolite",
         "windowMinutes": 10080,
         "resetsAt": 1797898386
@@ -455,15 +313,15 @@
       },
       {
         "date": "2026-12-28",
-        "usedPercent": 2.0,
+        "usedPercent": 4.0,
         "planType": "prolite",
         "windowMinutes": 10080,
         "resetsAt": 1799021612
       }
     ],
     "currentWindow": {
-      "observedAt": "2026-12-28T06:15:10.286Z",
-      "usedPercent": 2.0,
+      "observedAt": "2026-12-28T18:02:07.538Z",
+      "usedPercent": 4.0,
       "planType": "prolite",
       "windowMinutes": 10080,
       "resetsAt": 1799021612
@@ -481,105 +339,6 @@
         "rateLimitPercentDelta": 16.0
       },
       {
-        "file": "rollout-2026-12-14T18-43-10-01a27795-1ae2-7853-9e12-5171cd753ebe.jsonl",
-        "sessionId": "01a27795-1ae2-7853-9e12-5171cd753ebe",
-        "startDate": "2026-12-15",
-        "endDate": "2026-12-19",
-        "project": "find-the-thread-where-we-are",
-        "model": "gpt-6.2-sol",
-        "tokens": 229388846,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 46.0
-      },
-      {
-        "file": "rollout-2026-05-14T09-53-36-019e2768-7139-7e52-89cf-d8b4977243b1.jsonl",
-        "sessionId": "019e2768-7139-7e52-89cf-d8b4977243b1",
-        "startDate": "2026-05-14",
-        "endDate": "2026-09-18",
-        "project": "New project",
-        "model": "gpt-5.6-terra",
-        "tokens": 53391810,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 48.0
-      },
-      {
-        "file": "rollout-2026-12-18T13-39-15-01a28b18-4e09-7ee0-adc4-7fc899541b06.jsonl",
-        "sessionId": "01a28b18-4e09-7ee0-adc4-7fc899541b06",
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-19",
-        "project": "Counterpoint 2",
-        "model": "gpt-6.2-astra",
-        "tokens": 47395272,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 15.0
-      },
-      {
-        "file": "rollout-2026-12-18T12-29-25-01a28ad8-5ec3-7e90-89f9-b54098a1a070.jsonl",
-        "sessionId": "01a28ad8-5ec3-7e90-89f9-b54098a1a070",
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-18",
-        "project": "Counterpoint 2",
-        "model": "gpt-6.2-astra",
-        "tokens": 36377572,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 17.0
-      },
-      {
-        "file": "rollout-2026-12-18T13-32-57-01a28b12-89d2-7e71-99d5-43f7c5393204.jsonl",
-        "sessionId": "01a28b12-89d2-7e71-99d5-43f7c5393204",
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-18",
-        "project": "Counterpoint 2",
-        "model": "gpt-6.2-astra",
-        "tokens": 33838063,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 1.0
-      },
-      {
-        "file": "rollout-2026-12-20T15-13-17-01a295bb-1c40-7aa0-88ba-e1e69463bba3.jsonl",
-        "sessionId": "01a295bb-1c40-7aa0-88ba-e1e69463bba3",
-        "startDate": "2026-12-20",
-        "endDate": "2026-12-21",
-        "project": "Counterpoint 2",
-        "model": "codex-auto-review",
-        "tokens": 9240803,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 3.0
-      },
-      {
-        "file": "rollout-2026-12-18T15-55-16-01a28b94-d610-7df0-9362-0a8c4af54134.jsonl",
-        "sessionId": "01a28b94-d610-7df0-9362-0a8c4af54134",
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-19",
-        "project": "Counterpoint 2",
-        "model": "gpt-6.2-astra",
-        "tokens": 6855553,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 5.0
-      },
-      {
-        "file": "rollout-2026-12-18T15-55-34-01a28b95-1a78-76d1-96e3-0aea8cb2dc50.jsonl",
-        "sessionId": "01a28b95-1a78-76d1-96e3-0aea8cb2dc50",
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-19",
-        "project": "Counterpoint 2",
-        "model": "codex-auto-review",
-        "tokens": 5644532,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 5.0
-      },
-      {
-        "file": "rollout-2026-12-18T14-07-57-01a28b32-95e4-7ef1-9c26-a2e12d3719f1.jsonl",
-        "sessionId": "01a28b32-95e4-7ef1-9c26-a2e12d3719f1",
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-18",
-        "project": "Counterpoint 2",
-        "model": "codex-auto-review",
-        "tokens": 5194765,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 4.0
-      },
-      {
         "file": "rollout-2026-12-27T21-30-39-01a2bb21-1d7b-7c61-a06b-8bb50da3c6e6.jsonl",
         "sessionId": "01a2bb21-1d7b-7c61-a06b-8bb50da3c6e6",
         "startDate": "2026-12-28",
@@ -587,72 +346,6 @@
         "project": "Counterpoint 2",
         "model": "gpt-6.2-astra",
         "tokens": 4859153,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 1.0
-      },
-      {
-        "file": "rollout-2026-12-18T15-56-16-01a28b95-bf0b-7923-947f-6d4ca748286b.jsonl",
-        "sessionId": "01a28b95-bf0b-7923-947f-6d4ca748286b",
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-19",
-        "project": "Counterpoint 2",
-        "model": "codex-auto-review",
-        "tokens": 3714485,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 3.0
-      },
-      {
-        "file": "rollout-2026-12-18T18-09-58-01a28c10-278d-7960-b3c0-f49791111f0f.jsonl",
-        "sessionId": "01a28c10-278d-7960-b3c0-f49791111f0f",
-        "startDate": "2026-12-19",
-        "endDate": "2026-12-19",
-        "project": "New project",
-        "model": "codex-auto-review",
-        "tokens": 3623181,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 1.0
-      },
-      {
-        "file": "rollout-2026-12-18T13-14-18-01a28b01-774d-79c0-8c6a-1bbe43082c0b.jsonl",
-        "sessionId": "01a28ad8-5ec3-7e90-89f9-b54098a1a070",
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-18",
-        "project": "Counterpoint 2",
-        "model": "gpt-6.2-astra",
-        "tokens": 3099899,
-        "agentNickname": "Galileo",
-        "rateLimitPercentDelta": 4.0
-      },
-      {
-        "file": "rollout-2026-12-18T18-23-18-01a28c1c-5ce2-7422-abfd-accdbfb9f6b9.jsonl",
-        "sessionId": "01a28c1c-5ce2-7422-abfd-accdbfb9f6b9",
-        "startDate": "2026-12-19",
-        "endDate": "2026-12-19",
-        "project": "New project",
-        "model": "codex-auto-review",
-        "tokens": 3015173,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 0.0
-      },
-      {
-        "file": "rollout-2026-12-18T13-14-16-01a28b01-6dcf-7241-bd39-b14466a42aa3.jsonl",
-        "sessionId": "01a28ad8-5ec3-7e90-89f9-b54098a1a070",
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-18",
-        "project": "Counterpoint 2",
-        "model": "gpt-6.2-astra",
-        "tokens": 2947347,
-        "agentNickname": "Pasteur",
-        "rateLimitPercentDelta": 3.0
-      },
-      {
-        "file": "rollout-2026-12-18T18-28-42-01a28c21-4c80-74b2-a890-028eedb2d1f9.jsonl",
-        "sessionId": "01a28c21-4c80-74b2-a890-028eedb2d1f9",
-        "startDate": "2026-12-19",
-        "endDate": "2026-12-19",
-        "project": "New project",
-        "model": "codex-auto-review",
-        "tokens": 2789450,
         "agentNickname": null,
         "rateLimitPercentDelta": 1.0
       },
@@ -668,61 +361,6 @@
         "rateLimitPercentDelta": 1.0
       },
       {
-        "file": "rollout-2026-12-20T14-55-37-01a295aa-eff6-7f51-b540-982c0cb3ab67.jsonl",
-        "sessionId": "01a295aa-eff6-7f51-b540-982c0cb3ab67",
-        "startDate": "2026-12-20",
-        "endDate": "2026-12-20",
-        "project": "Counterpoint 2",
-        "model": "codex-auto-review",
-        "tokens": 1967558,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 0.0
-      },
-      {
-        "file": "rollout-2026-12-18T17-53-18-01a28c00-e615-7f21-9540-971a528a1e22.jsonl",
-        "sessionId": "01a28c00-e615-7f21-9540-971a528a1e22",
-        "startDate": "2026-12-19",
-        "endDate": "2026-12-19",
-        "project": "New project",
-        "model": "codex-auto-review",
-        "tokens": 1937516,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 0.0
-      },
-      {
-        "file": "rollout-2026-12-18T18-59-14-01a28c3d-4327-73b3-80e7-26822ecbc21b.jsonl",
-        "sessionId": "01a28c3d-4327-73b3-80e7-26822ecbc21b",
-        "startDate": "2026-12-19",
-        "endDate": "2026-12-19",
-        "project": "New project",
-        "model": "codex-auto-review",
-        "tokens": 1936577,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 0.0
-      },
-      {
-        "file": "rollout-2026-12-18T12-59-14-01a28af3-aa39-7b81-9827-77b2ceccb264.jsonl",
-        "sessionId": "01a28af3-aa39-7b81-9827-77b2ceccb264",
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-18",
-        "project": "Counterpoint 2",
-        "model": "codex-auto-review",
-        "tokens": 1862006,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 0.0
-      },
-      {
-        "file": "rollout-2026-12-18T19-11-55-01a28c48-df9b-7f21-b8e5-25dd88e53409.jsonl",
-        "sessionId": "01a28c48-df9b-7f21-b8e5-25dd88e53409",
-        "startDate": "2026-12-19",
-        "endDate": "2026-12-19",
-        "project": "New project",
-        "model": "codex-auto-review",
-        "tokens": 1840322,
-        "agentNickname": null,
-        "rateLimitPercentDelta": 0.0
-      },
-      {
         "file": "rollout-2026-12-27T21-30-47-01a2bb21-3bb0-7023-bd60-a954aea9ff3c.jsonl",
         "sessionId": "01a2bb21-3bb0-7023-bd60-a954aea9ff3c",
         "startDate": "2026-12-28",
@@ -734,38 +372,73 @@
         "rateLimitPercentDelta": 1.0
       },
       {
-        "file": "rollout-2026-12-18T12-36-45-01a28adf-1335-7373-997a-47d2601e9a33.jsonl",
-        "sessionId": "01a28adf-1335-7373-997a-47d2601e9a33",
-        "startDate": "2026-12-18",
-        "endDate": "2026-12-18",
+        "file": "rollout-2026-12-22T08-30-03-01a29e96-a9d1-7b30-bc0b-7bc83361f2b4.jsonl",
+        "sessionId": "01a29e96-a9d1-7b30-bc0b-7bc83361f2b4",
+        "startDate": "2026-12-22",
+        "endDate": "2026-12-22",
         "project": "Counterpoint 2",
         "model": "codex-auto-review",
-        "tokens": 1683079,
+        "tokens": 688858,
+        "agentNickname": null,
+        "rateLimitPercentDelta": 0.0
+      },
+      {
+        "file": "rollout-2026-12-28T10-00-12-01a2bdcf-5934-75a0-bf55-0606ed9946df.jsonl",
+        "sessionId": "01a2bdcf-5934-75a0-bf55-0606ed9946df",
+        "startDate": "2026-12-28",
+        "endDate": "2026-12-28",
+        "project": "Counterpoint 2",
+        "model": "gpt-6.2-astra",
+        "tokens": 651301,
         "agentNickname": null,
         "rateLimitPercentDelta": 1.0
+      },
+      {
+        "file": "rollout-2026-12-22T12-06-21-01a29f5c-af2c-7a12-9e75-10b42ea2e740.jsonl",
+        "sessionId": "01a29f5c-af2c-7a12-9e75-10b42ea2e740",
+        "startDate": "2026-12-23",
+        "endDate": "2026-12-23",
+        "project": "Counterpoint 2",
+        "model": "codex-auto-review",
+        "tokens": 251645,
+        "agentNickname": null,
+        "rateLimitPercentDelta": 0.0
+      },
+      {
+        "file": "rollout-2026-12-21T06-09-50-01a298ef-ec57-7d12-ab66-a7e82f090c7d.jsonl",
+        "sessionId": "01a298ef-ec57-7d12-ab66-a7e82f090c7d",
+        "startDate": "2026-12-21",
+        "endDate": "2026-12-21",
+        "project": "Counterpoint 2",
+        "model": "codex-auto-review",
+        "tokens": 95192,
+        "agentNickname": null,
+        "rateLimitPercentDelta": 0.0
+      },
+      {
+        "file": "rollout-2026-12-21T16-23-38-01a29b21-df07-7053-af1d-762ea1413f97.jsonl",
+        "sessionId": "01a29b21-df07-7053-af1d-762ea1413f97",
+        "startDate": "2026-12-22",
+        "endDate": "2026-12-22",
+        "project": "Counterpoint 2",
+        "model": "codex-auto-review",
+        "tokens": 48276,
+        "agentNickname": null,
+        "rateLimitPercentDelta": 0.0
+      },
+      {
+        "file": "rollout-2026-12-28T10-00-30-01a2bdcf-9edf-7291-818d-84eb5e3124d6.jsonl",
+        "sessionId": "01a2bdcf-9edf-7291-818d-84eb5e3124d6",
+        "startDate": "2026-12-28",
+        "endDate": "2026-12-28",
+        "project": "Counterpoint 2",
+        "model": "codex-auto-review",
+        "tokens": 26653,
+        "agentNickname": null,
+        "rateLimitPercentDelta": 0.0
       }
     ],
-    "threadFanouts": [
-      {
-        "parentProject": "Counterpoint 2",
-        "parentStartDate": "2026-12-18",
-        "parentTokens": 36377572,
-        "subagentCount": 3,
-        "subagentTotalTokens": 7058053,
-        "grandTotalTokens": 43435625,
-        "threadAgeAtFirstSpawnDays": 0,
-        "spawnDates": [
-          "2026-12-18",
-          "2026-12-18",
-          "2026-12-18"
-        ],
-        "agentNicknames": [
-          "Galileo",
-          "Pasteur",
-          "Archimedes"
-        ]
-      }
-    ]
+    "threadFanouts": []
   },
   "grok": null
 }
